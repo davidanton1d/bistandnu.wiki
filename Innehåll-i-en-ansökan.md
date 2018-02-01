@@ -89,29 +89,29 @@ För varje fält:
 * datum och belopp för nästa betalning
 
 * Sökande
-  * Lön efter skatt; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Arbetslöshetsersättning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Sjuk- och aktivitetsersättning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Sjukpenning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Föräldrapenning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Pension; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Underhållsstöd/-bidrag; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Barnbidrag; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Studiestöd; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Bostadsbidrag; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Övrigt; datum och belopp för senaste betalning, datum och belopp för nästa betalning
+  * Lön efter skatt
+  * Arbetslöshetsersättning
+  * Sjuk- och aktivitetsersättning
+  * Sjukpenning
+  * Föräldrapenning
+  * Pension
+  * Underhållsstöd/-bidrag
+  * Barnbidrag
+  * Studiestöd
+  * Bostadsbidrag
+  * Övrigt
 * Medsökande
-  * Lön efter skatt; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Arbetslöshetsersättning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Sjuk- och aktivitetsersättning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Sjukpenning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Föräldrapenning; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Pension; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Underhållsstöd/-bidrag; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Barnbidrag; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Studiestöd; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Bostadsbidrag; datum och belopp för senaste betalning, datum och belopp för nästa betalning
-  * Övrigt; datum och belopp för senaste betalning, datum och belopp för nästa betalning
+  * Lön efter skatt
+  * Arbetslöshetsersättning
+  * Sjuk- och aktivitetsersättning
+  * Sjukpenning
+  * Föräldrapenning
+  * Pension
+  * Underhållsstöd/-bidrag
+  * Barnbidrag
+  * Studiestöd
+  * Bostadsbidrag
+  * Övrigt
 
 * ### Tillgångar
   * Bankmedel; ja/nej + värde
